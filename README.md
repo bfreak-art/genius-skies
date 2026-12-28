@@ -8,6 +8,7 @@ Play: https://bfreak-art.github.io/genius-skies/
 - `sw.js` keeps a copy on the phone for instant, offline launches. Bump `VERSION` only when `three.min.js` or the icons change.
 - `three.min.js` is three.js r128 (MIT licence).
 - `ROADMAP.md` lists the improvement phases: what is done and what comes next.
+- `versions/` keeps the main earlier versions exactly as they were (only the path to three.js changed, to the copy in this folder): `v1` the first flight, `v2` the colossal block-built wonders, `v8` the six-aircraft combat version that first went online. Play them at `/versions/v1/` and so on.
 
 Inside `index.html`:
 - `GRAPHICS` holds the quality levels, sun shadows, sky reflections and the architecture materials (masonry joints, rooms behind windows).
