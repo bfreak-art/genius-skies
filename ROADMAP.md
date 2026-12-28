@@ -51,7 +51,7 @@ Decisions taken so far:
 - ⬜ Crepuscular rays (god rays), better clouds and fog layers.
 
 ## Phase 4 — Aircraft and jet effects
-- ⬜ Detailed code-built aircraft with moving control surfaces.
+- ✅ Detailed code-built aircraft with moving control surfaces (December 2026). Each plane is modelled from the real aircraft's dimensions: the Classic is a Cessna 172, the Stunt Biplane a Pitts Special, the Arrow Jet a BAE Hawk, the Jumbo Twinjet a Boeing 777, plus the A380 and the F-14. Ailerons, elevators and rudders follow the stick, jet fans spin and the gear sits on the ground.
 - ⬜ Wingtip vortices, shock diamonds in the afterburner exhaust, vapour cones near the speed of sound, heat haze.
 
 ## Phase 5 — Gameplay depth
