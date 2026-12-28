@@ -34,6 +34,11 @@ Decisions taken so far:
 - **Towns.** Street plans are grown with wave function collapse, in four regional styles: Paris, Rome, London and Agra. Neo City is rebuilt as a glass downtown with a twisting supertall.
 - **Statues.** Bronze statues are smoother and stand on moulded pedestals.
 
+## Brand restyle ✅ (December 2026)
+- The interface follows the Sculptor of Human Minds brand: Night ground, Panel windows, Bone pill buttons, Ember for the main action, Azure for support, Marcellus and Jost, Phosphor line icons.
+- The world is a clear late afternoon in real colours: a blue sky paling to Bone at the horizon, an Ember-tinted sun, natural grass, stone, sea and snow.
+- The aircraft wear brand liveries. The F-14 stays military grey.
+
 ## Phase 2 — Terrain
 - ⬜ Hydraulic erosion for believable valleys and ridges.
 - ⬜ Geometry clipmaps (rings of detail around the plane) for a bigger world.

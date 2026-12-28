@@ -1,7 +1,7 @@
 // Genius Skies offline cache.
 // The game page is always fetched fresh when online, so every published update shows up
 // on the next launch; the saved copy is used when offline or on a very slow connection.
-const VERSION='genius-skies-v2';
+const VERSION='genius-skies-v3';
 const SHELL=['./','index.html','three.min.js','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png'];
 
 self.addEventListener('install',e=>{

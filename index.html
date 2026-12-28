@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#8f79d8">
+<meta name="theme-color" content="#0E1532">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>Genius Skies</title>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
 <style>
   :root{
     --peach:#ffc9a0; --lav:#b7a1e8; --gold:#ffd166; --coral:#ff7e5f;
@@ -193,6 +193,115 @@
 
   #boundaryHint{position:fixed;top:30%;left:50%;transform:translateX(-50%);color:#fff;font-weight:600;font-size:15px;
     text-shadow:0 2px 8px rgba(70,58,94,.6);z-index:15;opacity:0;transition:opacity .4s;pointer-events:none}
+
+  /* =========================================================
+     BRAND LAYER — Sculptor of Human Minds
+     Night ground, Panel windows, Bone text and buttons, Ember for
+     the one thing to do now, Azure for support. Marcellus + Jost.
+     ========================================================= */
+  :root{
+    --night:#0E1532; --panel:#1A2550; --lift:#26336A; --bone:#ECE6DA; --bone2:#D6D2CC; --bink:#0B1026;
+    --ash:#9097AB; --ember:#FF8B45; --azure:#8DA6FF; --hair:rgba(236,230,218,.13); --hair2:rgba(236,230,218,.3);
+    --glassN:rgba(14,21,50,.78); --glassP:rgba(26,37,80,.9);
+    --display:'Marcellus',Optima,Georgia,serif; --body:'Jost',Futura,'Century Gothic',system-ui,sans-serif;
+  }
+  html,body{font-family:var(--body);font-weight:400;background:var(--night);color:var(--bone)}
+  button{font-family:var(--body)}
+  .ico{width:24px;height:24px;display:block}
+  button:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+
+  /* HUD */
+  .chip{background:var(--glassN);color:var(--bone);border:1px solid var(--hair);border-radius:999px;padding:6px 13px;
+    font-weight:400;font-size:13px;box-shadow:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-variant-numeric:tabular-nums}
+  #nearest .arr{color:var(--azure)}
+  #score{font-family:var(--body);font-weight:300;font-size:34px;color:var(--bone);text-shadow:0 2px 12px rgba(14,21,50,.55);font-variant-numeric:tabular-nums}
+  #mult{background:var(--ember);color:var(--bink);border-radius:999px;font-weight:500}
+  #hpWrap{height:9px;border-radius:999px;background:rgba(14,21,50,.55);border:1px solid var(--hair);box-shadow:none}
+  #hpFill{border-radius:999px}
+  .rbtn{display:grid;place-items:center;background:var(--glassN);color:var(--bone);border:1px solid var(--hair2);box-shadow:none;
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .rbtn .ico{width:20px;height:20px}
+  #joy{background:rgba(14,21,50,.26);border:1.5px solid rgba(236,230,218,.42)}
+  #joyNub{background:var(--bone);box-shadow:0 3px 12px rgba(14,21,50,.45)}
+  .tbtn{background:var(--glassN);color:var(--bone);border:1px solid var(--hair2);font-family:var(--body);font-weight:300;font-size:28px;
+    box-shadow:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .tbtn:active{background:var(--lift)}
+  #gearBtn,.abtn{display:grid;place-items:center;background:var(--glassN);color:var(--bone);border:1px solid var(--hair2);box-shadow:none;
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  #gearBtn.down{background:var(--bone);color:var(--bink);border-color:var(--bone)}
+  .abtn:active{background:var(--lift);color:var(--bone)}
+  #fireBtn{background:var(--ember);color:var(--bink);border-color:var(--ember)}
+  #fireBtn:active{background:#E8742F}
+  #boostBar{background:rgba(14,21,50,.55);border:1px solid var(--hair)}
+  #boostFill{background:var(--azure)}
+  #warnChip{background:var(--ember);color:var(--bink);border-color:var(--ember)}
+  #radar{background:rgba(14,21,50,.64);border:1px solid var(--hair);box-shadow:none}
+  #camBtn{display:grid;place-items:center;border:none;background:var(--ember);color:var(--bink);box-shadow:0 4px 16px rgba(14,21,50,.35)}
+  #camBtn .ico{width:30px;height:30px}
+  #galBtn{display:grid;place-items:center;background:var(--glassN);color:var(--bone);border:1px solid var(--hair2);border-radius:14px;box-shadow:none}
+  #galCount{background:var(--bone);color:var(--bink);font-weight:500;border-radius:999px}
+  #toast{background:var(--glassP);color:var(--bone);border:1px solid var(--hair);border-radius:22px;padding:12px 16px;
+    box-shadow:0 10px 30px rgba(5,7,15,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  #toast b{font-family:var(--display);font-weight:400;font-size:17px;line-height:1.15;margin-bottom:4px}
+  #toast span{color:var(--bone2);font-weight:300;font-size:13.5px;line-height:1.45}
+  #boundaryHint{color:var(--bone);font-weight:500;text-shadow:0 2px 10px rgba(14,21,50,.7)}
+
+  /* menu */
+  #menu{background:linear-gradient(180deg,rgba(14,21,50,.9) 0%,rgba(14,21,50,.78) 45%,rgba(14,21,50,.92) 100%)}
+  #menuSun,#menuPlane{display:none}
+  body.inMenu .hud,body.inMenu #scoreWrap,body.inMenu #radar,body.inMenu #gearBtn,body.inMenu #actBtns,
+  body.inMenu #joy,body.inMenu #throt,body.inMenu #photoBar{visibility:hidden}
+  #title{font-family:var(--display);font-weight:400;font-size:clamp(2.35rem,9vw,4.2rem);line-height:1.04;letter-spacing:0;color:var(--bone);text-shadow:none}
+  #subtitle{color:var(--bone2);font-weight:300;font-size:15px;margin:10px 0 22px}
+  #stepDots i{background:var(--hair2)}
+  #stepDots i.on{background:var(--bone)}
+  .stepHead{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:0;color:var(--bone);margin:4px 0 10px}
+  .stepHead.small{font-family:var(--body);font-weight:500;font-size:14px;color:var(--ash);margin:14px 0 8px}
+  #hgStage{background:radial-gradient(ellipse at 50% 72%,rgba(141,166,255,.22) 0%,rgba(26,37,80,.55) 48%,rgba(26,37,80,0) 74%)}
+  .hgNav{display:grid;place-items:center;width:44px;height:44px;background:var(--glassN);color:var(--bone);border:1px solid var(--hair2);box-shadow:none}
+  .hgNav .ico{width:18px;height:18px}
+  #hgName{font-family:var(--display);font-weight:400;font-size:24px;color:var(--bone);text-shadow:none;margin-top:4px}
+  #hgTrait{font-size:13px;font-weight:300;color:var(--ash);margin-bottom:10px}
+  #hgStats{background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;gap:7px 16px}
+  .st{font-size:11.5px;font-weight:400;color:var(--bone2)}
+  .st i{background:rgba(236,230,218,.12)}
+  .st i b{background:var(--azure)}
+  .pthumb{background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:4px 3px 6px}
+  .pthumb b{color:var(--bone2);font-weight:400;font-size:11px}
+  .pthumb.sel{background:var(--bone);border-color:var(--bone)}
+  .pthumb.sel b{color:var(--bink);font-weight:500}
+  #bootMsg{color:var(--ash);font-weight:400}
+  .bigBtn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--bone);color:var(--bink);
+    border-radius:999px;padding:15px 26px;font-weight:500;font-size:15px;letter-spacing:.01em;box-shadow:none;margin-top:14px}
+  .bigBtn::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ember);box-shadow:0 0 12px 2px rgba(255,139,69,.7)}
+  .linkBtn{background:transparent;color:var(--bone);border:1px solid var(--hair2);border-radius:999px;padding:8px 16px;font-weight:400;font-size:13px;margin-bottom:10px}
+  .modeCard{background:var(--panel);border:1px solid var(--hair);border-radius:22px;box-shadow:none;padding:16px 18px;gap:16px}
+  .step .modeCard{border:1px solid var(--hair)}
+  .modeCard .ic{width:46px;height:46px;border-radius:14px;background:var(--lift)!important;color:var(--bone)}
+  .modeCard .ic .ico{width:24px;height:24px}
+  .modeCard b{font-family:var(--display);font-weight:400;font-size:19px;color:var(--bone);margin-bottom:3px}
+  .modeCard span{color:var(--bone2);font-weight:300;font-size:13px;line-height:1.45}
+  .modeCard.sel{border-color:var(--azure);background:#22306A;box-shadow:none}
+  .diffBtn{background:transparent;color:var(--bone);border:1px solid var(--hair2);border-radius:999px;font-weight:400;font-size:14px;padding:10px 4px}
+  .diffBtn.sel{background:var(--bone);color:var(--bink);border-color:var(--bone);font-weight:500}
+  #diffDesc{color:var(--bone2);font-weight:300;font-size:13px;line-height:1.45}
+  .credit{font-size:11px;color:var(--ash);margin-top:14px}
+
+  /* panels: pause, game over, postcards */
+  #pauseMenu,#galleryModal,#photoView{background:rgba(14,21,50,.82)}
+  .panel{background:var(--panel);border:1px solid var(--hair);border-radius:22px;padding:24px 20px;box-shadow:0 18px 50px rgba(5,7,15,.45)}
+  .panel h2{font-family:var(--display);font-weight:400;font-size:28px;color:var(--bone);margin-bottom:16px}
+  .pbtn{display:flex;align-items:center;justify-content:center;gap:12px;background:transparent;color:var(--bone);border:1px solid var(--hair2);
+    border-radius:999px;padding:13px;margin:8px 0;font-weight:400;font-size:15px}
+  .pbtn:hover{border-color:var(--bone)}
+  .pbtn.primary{background:var(--bone);color:var(--bink);border-color:var(--bone);font-weight:500}
+  .pbtn.primary::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ember);box-shadow:0 0 12px 2px rgba(255,139,69,.7)}
+  #galGrid img{border:3px solid var(--bone);border-radius:10px;box-shadow:none}
+  #galEmpty{color:var(--ash)}
+  #postcard{background:var(--bone);border-radius:14px;transform:none;box-shadow:0 18px 50px rgba(5,7,15,.5)}
+  #pcCap span{font-family:var(--display);font-weight:400;color:var(--bink);font-size:18px}
+  #pcStamp{background:var(--ember);color:var(--bink);border:none;outline:none;border-radius:6px;transform:none}
+  #pcStamp .ico{width:22px;height:22px}
 </style>
 </head>
 <body class="inMenu booting">
@@ -216,8 +325,8 @@
   <div id="hpWrap"><div id="hpFill"></div></div>
 </div>
 <div id="btnRow">
-  <button class="rbtn" id="fsBtn">⛶</button>
-  <button class="rbtn" id="pauseBtn">II</button>
+  <button class="rbtn" id="fsBtn" aria-label="Full screen"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M214,48V96a6,6,0,0,1-12,0V62.48l-45.76,45.76a6,6,0,0,1-8.48-8.48L193.52,54H160a6,6,0,0,1,0-12h48A6,6,0,0,1,214,48ZM99.76,147.76,54,193.52V160a6,6,0,0,0-12,0v48a6,6,0,0,0,6,6H96a6,6,0,0,0,0-12H62.48l45.76-45.76a6,6,0,0,0-8.48-8.48ZM208,154a6,6,0,0,0-6,6v33.52l-45.76-45.76a6,6,0,0,0-8.48,8.48L193.52,202H160a6,6,0,0,0,0,12h48a6,6,0,0,0,6-6V160A6,6,0,0,0,208,154ZM62.48,54H96a6,6,0,0,0,0-12H48a6,6,0,0,0-6,6V96a6,6,0,0,0,12,0V62.48l45.76,45.76a6,6,0,0,0,8.48-8.48Z"/></svg></button>
+  <button class="rbtn" id="pauseBtn" aria-label="Pause"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,34H160a14,14,0,0,0-14,14V208a14,14,0,0,0,14,14h40a14,14,0,0,0,14-14V48A14,14,0,0,0,200,34Zm2,174a2,2,0,0,1-2,2H160a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2h40a2,2,0,0,1,2,2ZM96,34H56A14,14,0,0,0,42,48V208a14,14,0,0,0,14,14H96a14,14,0,0,0,14-14V48A14,14,0,0,0,96,34Zm2,174a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2H96a2,2,0,0,1,2,2Z"/></svg></button>
 </div>
 
 <div id="joy"><div id="joyNub"></div></div>
@@ -225,23 +334,23 @@
   <button class="tbtn" id="thUp">+</button>
   <button class="tbtn" id="thDn">−</button>
 </div>
-<button id="gearBtn">🛬</button>
+<button id="gearBtn" aria-label="Landing gear"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M254,216a6,6,0,0,1-6,6H104a6,6,0,0,1,0-12H248A6,6,0,0,1,254,216Zm-23.62-26.22L53.75,140.32A38.14,38.14,0,0,1,26,103.72V48A14,14,0,0,1,44.43,34.71l5.47,1.83a6,6,0,0,1,3.74,3.65l11,30.33L98,80V48a14,14,0,0,1,18.43-13.29l5.47,1.83a6,6,0,0,1,3.63,3.37l22.88,54.53,61.77,17.27A38.09,38.09,0,0,1,238,148.32V184a6,6,0,0,1-7.62,5.78ZM226,148.32a26.07,26.07,0,0,0-19-25l-64.58-18a6,6,0,0,1-3.91-3.46l-23-54.7-2.89-1A2,2,0,0,0,110,48V88a6,6,0,0,1-7.64,5.77l-44-12.54a6,6,0,0,1-4-3.73L43.34,47l-2.71-.9A1.91,1.91,0,0,0,40,46a2,2,0,0,0-1.16.38A2,2,0,0,0,38,48v55.72a26.09,26.09,0,0,0,19,25l169,47.33Z"/></svg></button>
 <div id="actBtns">
   <div id="boostGrp">
     <div id="boostBar"><div id="boostFill"></div></div>
-    <button class="abtn" id="boostBtn">⚡</button>
+    <button class="abtn" id="boostBtn" aria-label="Boost"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.84,118.63a6,6,0,0,0-3.73-4.25L150.88,92.17l15-75a6,6,0,0,0-10.27-5.27l-112,120a6,6,0,0,0,2.28,9.71l59.23,22.21-15,75a6,6,0,0,0,3.14,6.52A6.07,6.07,0,0,0,96,246a6,6,0,0,0,4.39-1.91l112-120A6,6,0,0,0,213.84,118.63ZM106,220.46l11.85-59.28a6,6,0,0,0-3.77-6.8l-55.6-20.85,91.46-98L138.12,94.82a6,6,0,0,0,3.77,6.8l55.6,20.85Z"/></svg></button>
   </div>
-  <button class="abtn" id="fireBtn">🚀</button>
+  <button class="abtn" id="fireBtn" aria-label="Fire a rocket"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.86,47.24a14,14,0,0,0-13.11-13.1c-12.31-.73-43.77.39-69.88,26.5L133.52,66H74.35a13.9,13.9,0,0,0-9.89,4.1L30.11,104.44a14,14,0,0,0,7.94,23.76l39.13,5.46,45.16,45.16L127.8,218a14,14,0,0,0,23.76,7.92l34.35-34.35a13.91,13.91,0,0,0,4.1-9.89V122.48l5.35-5.35h0C221.46,91,222.59,59.56,221.86,47.24ZM38.11,115a2,2,0,0,1,.49-2L72.94,78.58A2,2,0,0,1,74.35,78h47.17L77.87,121.64l-38.14-5.32A1.93,1.93,0,0,1,38.11,115ZM178,181.65a2,2,0,0,1-.59,1.41L143.08,217.4a2,2,0,0,1-3.4-1.11l-5.32-38.16L178,134.48Zm8.87-73h0L128,167.51,88.49,128l58.87-58.88a78.47,78.47,0,0,1,60.69-23A2,2,0,0,1,209.88,48,78.47,78.47,0,0,1,186.88,108.64ZM100,190.31C95.68,199.84,81.13,222,40,222a6,6,0,0,1-6-6c0-41.13,22.16-55.68,31.69-60a6,6,0,1,1,5,10.92c-7,3.17-22.53,13.52-24.47,42.91,29.39-1.94,39.74-17.52,42.91-24.47a6,6,0,1,1,10.92,5Z"/></svg></button>
 </div>
 <canvas id="radar" width="110" height="110"></canvas>
 
 <div id="photoBar">
-  <button id="galBtn">🖼<span id="galCount">0</span></button>
-  <button id="camBtn">📷</button>
+  <button id="galBtn" aria-label="Postcards"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,42H72A14,14,0,0,0,58,56V74H40A14,14,0,0,0,26,88V200a14,14,0,0,0,14,14H184a14,14,0,0,0,14-14V182h18a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42ZM70,56a2,2,0,0,1,2-2H216a2,2,0,0,1,2,2v67.57L204.53,110.1a14,14,0,0,0-19.8,0l-21.42,21.41L117.9,86.1a14,14,0,0,0-19.8,0L70,114.2ZM186,200a2,2,0,0,1-2,2H40a2,2,0,0,1-2-2V88a2,2,0,0,1,2-2H58v82a14,14,0,0,0,14,14H186Zm30-30H72a2,2,0,0,1-2-2V131.17l36.58-36.58a2,2,0,0,1,2.83,0l49.66,49.66a6,6,0,0,0,8.49,0l25.65-25.66a2,2,0,0,1,2.83,0l22,22V168A2,2,0,0,1,216,170ZM162,84a10,10,0,1,1,10,10A10,10,0,0,1,162,84Z"/></svg><span id="galCount">0</span></button>
+  <button id="camBtn" aria-label="Take a postcard"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208,58H179.21L165,36.67A6,6,0,0,0,160,34H96a6,6,0,0,0-5,2.67L76.78,58H48A22,22,0,0,0,26,80V192a22,22,0,0,0,22,22H208a22,22,0,0,0,22-22V80A22,22,0,0,0,208,58Zm10,134a10,10,0,0,1-10,10H48a10,10,0,0,1-10-10V80A10,10,0,0,1,48,70H80a6,6,0,0,0,5-2.67L99.21,46h57.57L171,67.33A6,6,0,0,0,176,70h32a10,10,0,0,1,10,10ZM128,90a42,42,0,1,0,42,42A42,42,0,0,0,128,90Zm0,72a30,30,0,1,1,30-30A30,30,0,0,1,128,162Z"/></svg></button>
 </div>
 <div id="flash"></div>
 <div id="toast"><b id="toastTitle"></b><span id="toastBody"></span></div>
-<div id="boundaryHint">🧭 Edge of the world — turning back</div>
+<div id="boundaryHint">Edge of the world. Turning back.</div>
 
 <!-- Main menu -->
 <div class="overlay" id="menu">
@@ -256,29 +365,29 @@
     <div class="stepHead">Choose your aircraft</div>
     <div id="hangar">
       <div id="hgStage"><canvas id="hgCanvas"></canvas>
-        <button class="hgNav" id="hgPrev" aria-label="Previous plane">‹</button>
-        <button class="hgNav" id="hgNext" aria-label="Next plane">›</button></div>
+        <button class="hgNav" id="hgPrev" aria-label="Previous plane"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M164.24,203.76a6,6,0,1,1-8.48,8.48l-80-80a6,6,0,0,1,0-8.48l80-80a6,6,0,0,1,8.48,8.48L88.49,128Z"/></svg></button>
+        <button class="hgNav" id="hgNext" aria-label="Next plane"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M180.24,132.24l-80,80a6,6,0,0,1-8.48-8.48L167.51,128,91.76,52.24a6,6,0,0,1,8.48-8.48l80,80A6,6,0,0,1,180.24,132.24Z"/></svg></button></div>
       <div id="hgName"></div>
       <div id="hgTrait"></div>
       <div id="hgStats"></div>
       <div id="hgThumbs"></div>
     </div>
-    <button class="bigBtn" id="btnNext">Next: choose your mission ›</button>
+    <button class="bigBtn" id="btnNext">Choose your mission</button>
   </div>
   <div class="step" id="step2" style="display:none">
     <div class="stepHead">Choose your mission</div>
-    <button class="linkBtn" id="btnBack">‹ <span id="pickedName">Classic</span> · change plane</button>
+    <button class="linkBtn" id="btnBack">Change plane · <span id="pickedName">Classic</span></button>
     <button class="modeCard" id="btnCollect">
-      <div class="ic" style="background:#fff0c9">⭐</div>
-      <div><b>Collect &amp; Explore</b><span>Golden rings, patrols, splitting bombers and the Leviathan. Land on the wonders for bonus points.</span></div>
+      <div class="ic"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M237.28,97.87A14.18,14.18,0,0,0,224.76,88l-60.25-4.87-23.22-56.2a14.37,14.37,0,0,0-26.58,0L91.49,83.11,31.24,88a14.18,14.18,0,0,0-12.52,9.89A14.43,14.43,0,0,0,23,113.32L69,152.93l-14,59.25a14.4,14.4,0,0,0,5.59,15,14.1,14.1,0,0,0,15.91.6L128,196.12l51.58,31.71a14.1,14.1,0,0,0,15.91-.6,14.4,14.4,0,0,0,5.59-15l-14-59.25L233,113.32A14.43,14.43,0,0,0,237.28,97.87Zm-12.14,6.37-48.69,42a6,6,0,0,0-1.92,5.92l14.88,62.79a2.35,2.35,0,0,1-.95,2.57,2.24,2.24,0,0,1-2.6.1L131.14,184a6,6,0,0,0-6.28,0L70.14,217.61a2.24,2.24,0,0,1-2.6-.1,2.35,2.35,0,0,1-1-2.57l14.88-62.79a6,6,0,0,0-1.92-5.92l-48.69-42a2.37,2.37,0,0,1-.73-2.65,2.28,2.28,0,0,1,2.07-1.65l63.92-5.16a6,6,0,0,0,5.06-3.69l24.63-59.6a2.35,2.35,0,0,1,4.38,0l24.63,59.6a6,6,0,0,0,5.06,3.69l63.92,5.16a2.28,2.28,0,0,1,2.07,1.65A2.37,2.37,0,0,1,225.14,104.24Z"/></svg></div>
+      <div><b>Collect and explore</b><span>Rings, patrols, splitting bombers and the Leviathan. Land on the wonders for bonus points.</span></div>
     </button>
     <button class="modeCard" id="btnCombat">
-      <div class="ic" style="background:#ffd9d2">⚔️</div>
+      <div class="ic"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M232,122H221.8A94.13,94.13,0,0,0,134,34.2V24a6,6,0,0,0-12,0V34.2A94.13,94.13,0,0,0,34.2,122H24a6,6,0,0,0,0,12H34.2A94.13,94.13,0,0,0,122,221.8V232a6,6,0,0,0,12,0V221.8A94.13,94.13,0,0,0,221.8,134H232a6,6,0,0,0,0-12Zm-98,87.76V200a6,6,0,0,0-12,0v9.76A82.09,82.09,0,0,1,46.24,134H56a6,6,0,0,0,0-12H46.24A82.09,82.09,0,0,1,122,46.24V56a6,6,0,0,0,12,0V46.24A82.09,82.09,0,0,1,209.76,122H200a6,6,0,0,0,0,12h9.76A82.09,82.09,0,0,1,134,209.76ZM128,90a38,38,0,1,0,38,38A38,38,0,0,0,128,90Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,128,154Z"/></svg></div>
       <div><b>Combat</b><span>Dogfight for survival. Endless enemy waves: shoot down as many as you can before you go down.</span></div>
     </button>
     <button class="modeCard" id="btnFree">
-      <div class="ic" style="background:#ffe4d1">🧭</div>
-      <div><b>Free Flight</b><span>Relaxed sightseeing. Fun facts, postcards, no damage ever.</span></div>
+      <div class="ic"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm0,192a90,90,0,1,1,90-90A90.1,90.1,0,0,1,128,218ZM173.32,74.63l-64,32a6,6,0,0,0-2.69,2.69l-32,64A6,6,0,0,0,80,182a6.06,6.06,0,0,0,2.68-.63l64-32a6,6,0,0,0,2.69-2.69l32-64a6,6,0,0,0-8.05-8.05Zm-33.79,64.9L93.42,162.58l23-46.11,46.11-23Z"/></svg></div>
+      <div><b>Free flight</b><span>Relaxed sightseeing. Fun facts, postcards, no damage ever.</span></div>
     </button>
     <div class="stepHead small">Difficulty</div>
     <div id="diffRow">
@@ -288,16 +397,16 @@
     </div>
     <div id="diffDesc"></div>
     <div id="bootMsg">Building the world…</div>
-    <button class="bigBtn" id="btnTakeoff">Take off ✈</button>
+    <button class="bigBtn" id="btnTakeoff">Take off</button>
   </div>
 </div>
 
 <!-- Game over -->
-<div class="overlay" id="gameOver" style="display:none;background:rgba(43,33,64,.85);backdrop-filter:blur(6px)">
+<div class="overlay" id="gameOver" style="display:none;background:rgba(14,21,50,.86);backdrop-filter:blur(6px)">
   <div class="panel">
-    <h2>💥 Game Over</h2>
-    <div id="goReason" style="color:#7a6d99;font-size:13px;margin-bottom:6px"></div>
-    <div id="goStats" style="color:var(--ink);font-weight:700;font-size:17px;margin-bottom:14px"></div>
+    <h2>Game over</h2>
+    <div id="goReason" style="color:var(--ash);font-size:13.5px;margin-bottom:8px"></div>
+    <div id="goStats" style="color:var(--bone);font-weight:300;font-size:22px;margin-bottom:14px;font-variant-numeric:tabular-nums"></div>
     <button class="pbtn primary" id="goRetry">Fly again</button>
     <button class="pbtn" id="goMenu">Main menu</button>
   </div>
@@ -313,6 +422,7 @@
     <button class="pbtn" id="btnInvert">Stick: push up = climb</button>
     <button class="pbtn" id="btnGfx">Graphics: Auto</button>
     <button class="pbtn" id="btnMenu">Main menu</button>
+    <div class="credit">Icons: Phosphor (MIT licence)</div>
   </div>
 </div>
 
@@ -321,7 +431,7 @@
   <div class="panel">
     <h2>Postcards</h2>
     <div id="galGrid"></div>
-    <div id="galEmpty">No postcards yet — fly close to a landmark and tap 📷</div>
+    <div id="galEmpty">No postcards yet. Fly close to a landmark and tap the camera.</div>
     <button class="pbtn primary" id="btnGalClose">Back to flight</button>
   </div>
 </div>
@@ -330,7 +440,7 @@
 <div class="overlay" id="photoView">
   <div id="postcard">
     <img id="pcImg" alt="postcard">
-    <div id="pcCap"><span id="pcLabel">Greetings from Genius Skies</span><div id="pcStamp">✈️</div></div>
+    <div id="pcCap"><span id="pcLabel">Greetings from Genius Skies</span><div id="pcStamp"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M183,113.65l30.1-28.32.13-.13A30,30,0,0,0,170.8,42.77l-.13.13L142.35,73,58.05,42.35a6,6,0,0,0-6.29,1.39l-24,24A6,6,0,0,0,28.67,77l65.92,43.94L77.52,138H56a6,6,0,0,0-4.24,1.76l-24,24a6,6,0,0,0,2,9.82l37.62,15,15,37.56,0,.12a6,6,0,0,0,7.81,3.27,5.94,5.94,0,0,0,2.07-1.41l23.91-23.91A6,6,0,0,0,118,200V178.48l17.07-17.07L179,227.33a6,6,0,0,0,9.23.91l24-24a6,6,0,0,0,1.39-6.29Zm1.94,100.93L141,148.66a6,6,0,0,0-4.4-2.64l-.59,0a6,6,0,0,0-4.24,1.76l-24,24A6,6,0,0,0,106,176v21.52L90.2,213.32,77.57,181.77a6,6,0,0,0-3.34-3.35L42.68,165.8,58.49,150H80a6,6,0,0,0,4.25-1.76l24-24a6,6,0,0,0-.92-9.23L41.42,71.06,57.54,54.93,142,85.63a6,6,0,0,0,6.42-1.53l31-32.9A18,18,0,0,1,204.8,76.66l-32.9,31a6,6,0,0,0-1.53,6.42l30.7,84.41Z"/></svg></div></div>
   </div>
   <div class="row">
     <a class="pbtn" id="btnDownload" download="genius-skies-postcard.jpg" style="text-decoration:none;text-align:center;flex:1">Save</a>
@@ -356,10 +466,10 @@ window.__gsT0=performance.now();
 
 // ---------- Palette & helpers ----------
 const PAL = {
-  fog:0xf3bfa4,
-  grass:0x9fbf8f, grassB:0x8cb47e, sand:0xe8c98f, rock:0x9a86b8, snow:0xf6efff,
-  sea:0x66b8c4, tree1:0x5f9e6e, tree2:0x7fae67, trunk:0x8a6a4f,
-  bronze:0xb08d57, stone:0x9b93ad, gold:0xffd166, coral:0xff7e5f, patina:0x6fae9e
+  fog:0xd3dceb,
+  grass:0x77985a, grassB:0x5e8048, sand:0xdcc79e, rock:0x8c867c, snow:0xf2f4f7,
+  sea:0x3c84a6, tree1:0x47834a, tree2:0x689a40, trunk:0x6e5038,
+  bronze:0xb08d57, stone:0x9a958c, gold:0xffd166, coral:0xff8b45, patina:0x6fae9e
 };
 const rnd=(a,b)=>a+Math.random()*(b-a);
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -404,16 +514,16 @@ scene.fog=new THREE.Fog(PAL.fog, 900, 7600);
 const camera=new THREE.PerspectiveCamera(62, innerWidth/innerHeight, 0.5, 24000);
 camera.position.set(0,300,-900);
 
-const hemi=new THREE.HemisphereLight(0xffe8d0, 0x8f79b8, 0.95); scene.add(hemi);
+const hemi=new THREE.HemisphereLight(0xc4d5f4, 0x6f6a4c, 0.9); scene.add(hemi);
 const sunDir=new THREE.Vector3(-0.55,0.42,0.72).normalize();
-const dirLight=new THREE.DirectionalLight(0xffd9a8, 1.0);
+const dirLight=new THREE.DirectionalLight(0xffe6c6, 1.12);
 dirLight.position.copy(sunDir).multiplyScalar(2000); scene.add(dirLight);
 
 function gradTex(){
   const cv=document.createElement('canvas'); cv.width=16; cv.height=256;
   const g=cv.getContext('2d'); const gr=g.createLinearGradient(0,0,0,256);
-  gr.addColorStop(0,'#8f79d8'); gr.addColorStop(0.45,'#d9a0c8');
-  gr.addColorStop(0.72,'#ffc9a0'); gr.addColorStop(1,'#ffe2b8');
+  gr.addColorStop(0,'#2b4f9c'); gr.addColorStop(0.38,'#4f78c9');
+  gr.addColorStop(0.62,'#8fabe6'); gr.addColorStop(0.82,'#c7d4ee'); gr.addColorStop(1,'#ece6da');
   g.fillStyle=gr; g.fillRect(0,0,16,256);
   return new THREE.CanvasTexture(cv);
 }
@@ -428,7 +538,7 @@ function discTex(inner,outer){
   g.fillStyle=gr; g.fillRect(0,0,128,128);
   return new THREE.CanvasTexture(cv);
 }
-const sun=new THREE.Sprite(new THREE.SpriteMaterial({map:discTex('#fff7e0','#ffd98f'), fog:false, depthWrite:false, transparent:true}));
+const sun=new THREE.Sprite(new THREE.SpriteMaterial({map:discTex('#fffaf0','#ffc890'), fog:false, depthWrite:false, transparent:true}));
 sun.scale.set(2400,2400,1); scene.add(sun);
 
 // =========================================================
@@ -482,7 +592,7 @@ function updateSunShadow(){
   const es=new THREE.Scene();
   es.add(new THREE.Mesh(new THREE.SphereGeometry(50,32,16),
     new THREE.MeshBasicMaterial({map:gradTex(), side:THREE.BackSide})));
-  const ground=new THREE.Mesh(new THREE.CircleGeometry(49,32), new THREE.MeshBasicMaterial({color:0x93ad83}));
+  const ground=new THREE.Mesh(new THREE.CircleGeometry(49,32), new THREE.MeshBasicMaterial({color:0x5f7a4a}));
   ground.rotation.x=-Math.PI/2; ground.position.y=-5; es.add(ground);
   const sunB=new THREE.Mesh(new THREE.SphereGeometry(5,16,8), new THREE.MeshBasicMaterial({color:0xfff1d2}));
   sunB.position.copy(sunDir).multiplyScalar(40); es.add(sunB);
@@ -1553,7 +1663,7 @@ function finalizeStruct(st){
 }
 // colours that default to a non-stone surface when a block has no detail of its own
 const AR_MAT_OF={0x7a5c3e:'paint',0xd94f2b:'paint',0xffd166:'gold',0x6fae9e:'patina',
-  0x4a4458:'metal',0x6a6480:'metal',0x35d0e8:'emit'};
+  0x1f2748:'metal',0x34407a:'metal',0xff8b45:'emit'};
 // a broken block: hide its box (far) and fold its detail away (near)
 function hidePiece(st,b){
   if(b.mesh){ b.mesh.setMatrixAt(b.inst,hideMtx); b.mesh.instanceMatrix.needsUpdate=true; }
@@ -1577,7 +1687,7 @@ function updateLOD(){
 
 // colors
 const C_IRON=0x7a5c3e, C_SAND=0xe8c07a, C_TRAV=0xd9c7a3, C_WHITE=0xf6f1e7,
-      C_STONE=0x9b93ad, C_PATINA=0x6fae9e, C_CREAM=0xd9b98a, C_GOLD=0xffd166,
+      C_STONE=0x9a958c, C_PATINA=0x6fae9e, C_CREAM=0xd9b98a, C_GOLD=0xffd166,
       C_ORANGE=0xd94f2b, C_MOAI=0x8f9484, C_TUFF=0xb0543a, C_GREEN=0x4e7d6a;
 const C_DARK=0x2b2433, C_PAVE=0xd9ccb2, C_LAWN=0x8fbc7a, C_PATH=0xe6d6b3, C_HEDGE=0x5f9a62;
 
@@ -2120,7 +2230,7 @@ function buildTaj(x,z){
 // =========================================================
 function buildLiberty(x,z){
   const st=newStruct(x,z);
-  const PAT=0x7fb9a6, PAT2=0x5f9a88, PAT3=0x92c8b6, GR=0xa29cb0, GR2=0x8d879c, GR3=0xb7b1c2;
+  const PAT=0x7fb9a6, PAT2=0x5f9a88, PAT3=0x92c8b6, GR=0xa49f95, GR2=0x8e897f, GR3=0xb8b3a8;
   // star fort (permanent)
   scenery();
   const star=[]; for(let i=0;i<22;i++){ const a=i/22*Math.PI*2, r=i%2?232:300; star.push([Math.cos(a)*r,Math.sin(a)*r]); }
@@ -2741,7 +2851,7 @@ function buildLeviathan(x,z){
   const st=newStruct(x,z);
   st.baseY=720; st.group.position.y=720; st.noIntegrity=true; st.ship=true; // it flies
   LEV.st=st;
-  const HULL=0x4a4458, PANEL=0x6a6480, GLOW=0x35d0e8;
+  const HULL=0x1f2748, PANEL=0x34407a, GLOW=0xff8b45;
   for(let i=0;i<14;i++){
     const t=i/13, hx=-650+i*100;
     const w=lerp(560,90,t);
@@ -2758,7 +2868,7 @@ function buildLeviathan(x,z){
   }
   for(const ez of [-150,0,150]){               // engines
     blk(st,-730,0,ez, 70,60,60, GLOW,true);
-    const gl=new THREE.Sprite(new THREE.SpriteMaterial({map:discTex('#bff4ff','#35d0e8'), transparent:true, depthWrite:false}));
+    const gl=new THREE.Sprite(new THREE.SpriteMaterial({map:discTex('#ffe4cc','#ff8b45'), transparent:true, depthWrite:false}));
     gl.scale.set(130,130,1); gl.position.set(-800,0,ez); decor(st,gl);
   }
   return finalizeStruct(st);
@@ -2836,7 +2946,7 @@ function nameplateTex(name){
   const g=cv.getContext('2d');
   g.fillStyle='#caa64a'; g.fillRect(0,0,512,128);
   g.strokeStyle='#8a6a1f'; g.lineWidth=10; g.strokeRect(8,8,496,112);
-  g.fillStyle='#4a3410'; g.font='700 54px Fredoka, sans-serif';
+  g.fillStyle='#4a3410'; g.font='400 56px Marcellus, Optima, Georgia, serif';
   g.textAlign='center'; g.textBaseline='middle';
   g.fillText(name.toUpperCase(),256,66);
   return new THREE.CanvasTexture(cv);
@@ -2852,7 +2962,7 @@ function addCollider(x,z,r,h){
 function noteTex(){
   const cv=document.createElement('canvas'); cv.width=cv.height=128;
   const g=cv.getContext('2d');
-  g.fillStyle='#ffd166'; g.font='700 96px Fredoka, sans-serif';
+  g.fillStyle='#ffd166'; g.font='400 96px Jost, Futura, sans-serif';
   g.textAlign='center'; g.textBaseline='middle';
   g.shadowColor='rgba(70,58,94,0.5)'; g.shadowBlur=8;
   g.fillText('\u266A',64,68);
@@ -2862,19 +2972,19 @@ function noteTex(){
 // grand moulded pedestal: stepped base, die with pilasters and panels, cornice; figure stands at y=252
 function pedestal(P,g,name){
   const S=PB(AMAT.stone);
-  S.box(0x8a839c,376,12,376, 0,6,0);
-  S.box(0x938ca6,352,22,352, 0,23,0);
+  S.box(0x8a857c,376,12,376, 0,6,0);
+  S.box(0x939086,352,22,352, 0,23,0);
   S.box(0x8f88a2,330,12,330, 0,40,0);
-  S.box(0x9b93ad,302,26,302, 0,59,0);
-  S.box(0xa39bb5,268,9,268, 0,76.5,0);
-  S.box(0x968fa9,254,9,254, 0,85.5,0);
-  S.box(0x8f87a3,220,140,220, 0,160,0);
-  for(const sx of [-1,1]) for(const sz of [-1,1]) S.box(0x9d95b0,26,140,26, sx*104,160,sz*104);
-  for(const [px,pz,ry] of [[111,0,Math.PI/2],[-111,0,Math.PI/2]]) S.box(0x847c96,120,96,2, px,160,pz,0,ry,0);
-  S.box(0xa39bb5,240,8,240, 0,234,0);
-  S.box(0xaaa2bc,252,7,252, 0,241.5,0);
-  S.box(0xb2aac4,262,5,262, 0,247.5,0);
-  S.box(0x9b93ad,236,2,236, 0,251,0);
+  S.box(0x9a958c,302,26,302, 0,59,0);
+  S.box(0xa6a196,268,9,268, 0,76.5,0);
+  S.box(0x969187,254,9,254, 0,85.5,0);
+  S.box(0x8f8a80,220,140,220, 0,160,0);
+  for(const sx of [-1,1]) for(const sz of [-1,1]) S.box(0x9d988e,26,140,26, sx*104,160,sz*104);
+  for(const [px,pz,ry] of [[111,0,Math.PI/2],[-111,0,Math.PI/2]]) S.box(0x858076,120,96,2, px,160,pz,0,ry,0);
+  S.box(0xa6a196,240,8,240, 0,234,0);
+  S.box(0xaca79c,252,7,252, 0,241.5,0);
+  S.box(0xb3aea3,262,5,262, 0,247.5,0);
+  S.box(0x9a958c,236,2,236, 0,251,0);
   g.add(S.build());
   const tex=nameplateTex(name);
   const p1=new THREE.Mesh(new THREE.PlaneGeometry(170,44), new THREE.MeshBasicMaterial({map:tex}));
@@ -3087,10 +3197,10 @@ function buildEinstein(x,z){
   const bg=bcv.getContext('2d');
   bg.fillStyle='#2e4638'; bg.fillRect(0,0,256,170);
   bg.strokeStyle='#8a6a4f'; bg.lineWidth=14; bg.strokeRect(7,7,242,156);
-  bg.fillStyle='#f4f0e2'; bg.font='700 54px Fredoka, sans-serif';
+  bg.fillStyle='#f4f0e2'; bg.font='400 54px Jost, Futura, sans-serif';
   bg.textAlign='center'; bg.textBaseline='middle';
   bg.fillText('E = mc\u00B2',128,70);
-  bg.font='400 26px Fredoka, sans-serif';
+  bg.font='300 26px Jost, Futura, sans-serif';
   bg.fillText('t\u2032 = \u03B3t',128,124);
   const board=new THREE.Mesh(new THREE.PlaneGeometry(160,106),
     new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(bcv), side:THREE.DoubleSide}));
@@ -3127,7 +3237,7 @@ function buildMusk(x,z){
   P.box(0x35d0e8,36,3,14, 0,558,23);                    // visor glow line
   // Falcon-style rocket on its launch mount
   const RX=-198;
-  P.box(0x8f87a3,150,26,150, RX,265,0);                  // launch pad
+  P.box(0x8f8a80,150,26,150, RX,265,0);                  // launch pad
   for(let i=0;i<4;i++){
     const a=i/4*Math.PI*2+Math.PI/4;
     P.tube(0x5a5570,5,7, RX+Math.cos(a)*30,470,Math.sin(a)*30, RX+Math.cos(a)*58,278,Math.sin(a)*58); // landing legs
@@ -3151,9 +3261,9 @@ function buildMusk(x,z){
 // ---------- MOZART — the prodigy at his grand piano ----------
 function buildMozart(x,z){
   const g=sgroup(x,z), P=PB();
-  P.box(0x8a839c,420,30,340, 0,15,0);
-  P.box(0x938ca6,380,30,300, 0,45,0);
-  P.box(0x9b93ad,340,32,260, 0,76,0);
+  P.box(0x8a857c,420,30,340, 0,15,0);
+  P.box(0x939086,380,30,300, 0,45,0);
+  P.box(0x9a958c,340,32,260, 0,76,0);
   const tex=nameplateTex('Mozart');
   const p1=new THREE.Mesh(new THREE.PlaneGeometry(170,44), new THREE.MeshBasicMaterial({map:tex}));
   p1.position.set(0,60,131); g.add(p1);
@@ -3227,9 +3337,9 @@ function buildMozart(x,z){
 // ---------- HAWKING — mind over the event horizon ----------
 function buildHawking(x,z){
   const g=sgroup(x,z), P=PB();
-  P.box(0x8a839c,360,30,360, 0,15,0);
-  P.box(0x938ca6,320,30,320, 0,45,0);
-  P.box(0x9b93ad,280,32,280, 0,76,0);
+  P.box(0x8a857c,360,30,360, 0,15,0);
+  P.box(0x939086,320,30,320, 0,45,0);
+  P.box(0x9a958c,280,32,280, 0,76,0);
   const tex=nameplateTex('Hawking');
   const p1=new THREE.Mesh(new THREE.PlaneGeometry(170,44), new THREE.MeshBasicMaterial({map:tex}));
   p1.position.set(0,60,141); g.add(p1);
@@ -3249,10 +3359,10 @@ function buildHawking(x,z){
   for(const s of [-1,1]){
     const WX=s*58;
     P.tor(0x22203a,42,7, WX,TOP+52,-24, 0,Math.PI/2,0);  // drive wheel
-    P.tor(0x8f87a3,32,3, WX,TOP+52,-24, 0,Math.PI/2,0);  // handrim
-    P.cyl(0x8f87a3,7,7,10, WX,TOP+52,-24, 0,0,Math.PI/2);
+    P.tor(0x8f8a80,32,3, WX,TOP+52,-24, 0,Math.PI/2,0);  // handrim
+    P.cyl(0x8f8a80,7,7,10, WX,TOP+52,-24, 0,0,Math.PI/2);
     for(let sp2=0;sp2<4;sp2++)
-      P.box(0x8f87a3,3,80,3, WX,TOP+52,-24, sp2*Math.PI/4,0,0); // spokes? oriented in wheel plane
+      P.box(0x8f8a80,3,80,3, WX,TOP+52,-24, sp2*Math.PI/4,0,0); // spokes? oriented in wheel plane
     P.sph(0x22203a,11, s*36,TOP+22,58);                  // casters
     P.box(FR,6,20,6, s*36,TOP+38,58);
   }
@@ -3445,16 +3555,16 @@ buildTowns(); // street-planned towns, destructible too
 function labelTex(name,sub){
   const cv=document.createElement('canvas'); cv.width=512; cv.height=150;
   const g=cv.getContext('2d');
-  const r=34; g.fillStyle='rgba(255,255,255,0.94)';
+  const r=34; g.fillStyle='rgba(14,21,50,0.88)';
   g.beginPath();
   g.moveTo(r,10); g.lineTo(512-r,10); g.quadraticCurveTo(502,10,502,10+r);
   g.lineTo(502,110-r); g.quadraticCurveTo(502,110,512-r,110);
   g.lineTo(r,110); g.quadraticCurveTo(10,110,10,110-r);
   g.lineTo(10,10+r); g.quadraticCurveTo(10,10,r,10); g.fill();
   g.beginPath(); g.moveTo(236,110); g.lineTo(276,110); g.lineTo(256,140); g.fill();
-  g.fillStyle='#463a5e'; g.textAlign='center';
-  g.font='700 40px Fredoka, sans-serif'; g.fillText(name,256,56);
-  g.fillStyle='#8a7bb0'; g.font='500 26px Fredoka, sans-serif'; g.fillText(sub,256,92);
+  g.fillStyle='#ECE6DA'; g.textAlign='center';
+  g.font='400 40px Marcellus, Optima, Georgia, serif'; g.fillText(name,256,58);
+  g.fillStyle='#9097AB'; g.font='400 25px Jost, Futura, sans-serif'; g.fillText(sub,256,93);
   return new THREE.CanvasTexture(cv);
 }
 for(const s of SITES){
@@ -3463,6 +3573,10 @@ for(const s of SITES){
   sp.position.set(s.pos.x, s.labelY, s.pos.z);
   scene.add(sp); s.label=sp;
 }
+// once the brand fonts arrive, redraw the labels in them
+if(document.fonts&&document.fonts.load) Promise.all([document.fonts.load('40px Marcellus'),document.fonts.load('25px Jost')]).then(()=>{
+  for(const s of SITES){ const old=s.label.material.map; s.label.material.map=labelTex(s.name,s.sub); s.label.material.needsUpdate=true; old.dispose(); }
+}).catch(()=>{});
 
 // =========================================================
 // PLANE
@@ -3473,7 +3587,7 @@ scene.add(plane);
 const pm=c=>new THREE.MeshLambertMaterial({color:c, flatShading:true});
 function makeGear(pts,wR,upY){
   const gear=new THREE.Group();
-  const dk=pm(0x5a4a7a), wm=pm(0x3a3145);
+  const dk=pm(0x3a3f4a), wm=pm(0x1e2128);
   for(const [gx,gy,gz] of pts){
     const strut=new THREE.Mesh(new THREE.BoxGeometry(0.5,2.6,0.5),dk);
     strut.position.set(gx,gy+1.3,gz); gear.add(strut);
@@ -3490,12 +3604,12 @@ function jetFlame(x,y,z){
 }
 function buildClassic(){
   const m=new THREE.Group(); const u=m.userData={spinners:[],breakables:[],jetFlames:[],sweep:null};
-  const red=pm(0xff7e5f), cream=pm(0xfff3e0), dk=pm(0x5a4a7a);
+  const red=pm(0xff8b45), cream=pm(0xece6da), dk=pm(0x26336a);
   const fus=new THREE.Mesh(new THREE.CylinderGeometry(1.6,2.4,10,8),red);
   fus.rotation.x=Math.PI/2; m.add(fus);
   const nose=new THREE.Mesh(new THREE.ConeGeometry(1.6,3,8),cream);
   nose.rotation.x=Math.PI/2; nose.position.z=6.5; m.add(nose);
-  const canopy=new THREE.Mesh(new THREE.SphereGeometry(1.5,8,6),pm(0xbfe8f4));
+  const canopy=new THREE.Mesh(new THREE.SphereGeometry(1.5,8,6),pm(0xa9bcf5));
   canopy.scale.set(1,0.8,1.4); canopy.position.set(0,1.7,1); m.add(canopy);
   const wing=new THREE.Mesh(new THREE.BoxGeometry(18,0.5,3.6),cream);
   wing.position.set(0,0.6,0.5); m.add(wing);
@@ -3516,7 +3630,7 @@ function buildClassic(){
 }
 function buildBiplane(){
   const m=new THREE.Group(); const u=m.userData={spinners:[],breakables:[],jetFlames:[],sweep:null};
-  const red=pm(0xd94f4f), cream=pm(0xf6e6b8), dk=pm(0x5a4a7a);
+  const red=pm(0xff8b45), cream=pm(0xece6da), dk=pm(0x1a2550);
   const fus=new THREE.Mesh(new THREE.CylinderGeometry(1.4,1.9,9,8),red);
   fus.rotation.x=Math.PI/2; m.add(fus);
   const cowl=new THREE.Mesh(new THREE.CylinderGeometry(2,2,1.6,10),dk);
@@ -3545,12 +3659,12 @@ function buildBiplane(){
 }
 function buildArrow(){
   const m=new THREE.Group(); const u=m.userData={spinners:[],breakables:[],jetFlames:[],sweep:null};
-  const wht=pm(0xf2f0f4), teal=pm(0x3fb8a8), dk=pm(0x3a3550);
+  const wht=pm(0xece6da), teal=pm(0x8da6ff), dk=pm(0x1a2550);
   const fus=new THREE.Mesh(new THREE.CylinderGeometry(1.2,1.5,13,8),wht);
   fus.rotation.x=Math.PI/2; m.add(fus);
   const nose=new THREE.Mesh(new THREE.ConeGeometry(1.2,4,8),teal);
   nose.rotation.x=Math.PI/2; nose.position.z=8.3; m.add(nose);
-  const canopy=new THREE.Mesh(new THREE.SphereGeometry(1.2,8,6),pm(0xbfe8f4));
+  const canopy=new THREE.Mesh(new THREE.SphereGeometry(1.2,8,6),pm(0xa9bcf5));
   canopy.scale.set(1,0.75,2); canopy.position.set(0,1.3,2.5); m.add(canopy);
   const wL=new THREE.Mesh(new THREE.BoxGeometry(7.5,0.4,3),teal);
   wL.position.set(-4.4,0,0); wL.rotation.y=0.5; m.add(wL);
@@ -3568,7 +3682,7 @@ function buildArrow(){
 }
 function buildJumbo(){
   const m=new THREE.Group(); const u=m.userData={spinners:[],breakables:[],jetFlames:[],sweep:null};
-  const wht=pm(0xf2f0f4), coral=pm(0xff7e5f), dk=pm(0x3a3550), win=pm(0x7fe0ff);
+  const wht=pm(0xece6da), coral=pm(0xff8b45), dk=pm(0x1a2550), win=pm(0x8da6ff);
   const fus=new THREE.Mesh(new THREE.CylinderGeometry(2.1,2.1,20,10),wht);
   fus.rotation.x=Math.PI/2; m.add(fus);
   const nose=new THREE.Mesh(new THREE.SphereGeometry(2.1,9,8),wht);
@@ -3604,7 +3718,7 @@ function buildJumbo(){
 }
 function buildA380(){
   const m=new THREE.Group(); const u=m.userData={spinners:[],breakables:[],jetFlames:[],sweep:null};
-  const wht=pm(0xf2f0f4), blue=pm(0x5a7fd9), dk=pm(0x3a3550), win=pm(0x7fe0ff);
+  const wht=pm(0xece6da), blue=pm(0x26336a), dk=pm(0x1a2550), win=pm(0x8da6ff);
   const fus=new THREE.Mesh(new THREE.CylinderGeometry(2.9,2.9,24,10),wht);
   fus.rotation.x=Math.PI/2; fus.scale.y=1.22; m.add(fus);
   const deck=new THREE.Mesh(new THREE.CylinderGeometry(1.5,1.5,17,8),wht);
@@ -3648,14 +3762,14 @@ function buildA380(){
 }
 function buildF14(){
   const m=new THREE.Group(); const u=m.userData={spinners:[],breakables:[],jetFlames:[],sweep:[]};
-  const gray=pm(0x9aa2b8), dgray=pm(0x6a7288), dk=pm(0x3a3550);
+  const gray=pm(0x959ba3), dgray=pm(0x6b7179), dk=pm(0x2e333a);
   const body=new THREE.Mesh(new THREE.BoxGeometry(4.6,1.3,10),gray);
   body.position.set(0,0.2,-0.5); m.add(body);
   const nose=new THREE.Mesh(new THREE.ConeGeometry(0.95,4.5,8),dgray);
   nose.rotation.x=Math.PI/2; nose.position.z=6.8; m.add(nose);
   const cone2=new THREE.Mesh(new THREE.CylinderGeometry(0.95,1.6,2.5,8),gray);
   cone2.rotation.x=Math.PI/2; cone2.position.z=3.4; m.add(cone2);
-  const canopy=new THREE.Mesh(new THREE.SphereGeometry(1,8,6),pm(0xbfe8f4));
+  const canopy=new THREE.Mesh(new THREE.SphereGeometry(1,8,6),pm(0xa9bcf5));
   canopy.scale.set(1,0.7,2.4); canopy.position.set(0,1.1,2.2); m.add(canopy);
   for(const sgn of [-1,1]){
     const intake=new THREE.Mesh(new THREE.BoxGeometry(1.3,1.5,5),dgray);
@@ -3753,7 +3867,7 @@ scene.add(shadow);
 
 // ---------- Particles ----------
 const puffTex=discTex('rgba(255,255,255,0.95)','rgba(255,255,255,0.4)');
-const goldTex=discTex('#ffe9a8','#ffb84e');
+const goldTex=discTex('#ffe0c8','#ff8b45');
 const fireTex=discTex('#ffd9a0','#ff6a3a');
 const darkTex=discTex('rgba(90,80,100,0.9)','rgba(70,60,80,0.4)');
 const POOL=[];
@@ -4101,7 +4215,7 @@ function ringSpots(){
 }
 (function buildRings(){
   const geo=new THREE.TorusGeometry(18,2.6,7,20);
-  const mat=new THREE.MeshLambertMaterial({color:PAL.gold, emissive:0xa87400, flatShading:true});
+  const mat=new THREE.MeshLambertMaterial({color:0xff8b45, emissive:0xb0400c});
   for(const [x,y,z] of ringSpots()){
     const m=new THREE.Mesh(geo,mat);
     m.position.set(x,y,z); m.rotation.y=rnd(0,Math.PI);
@@ -4154,13 +4268,15 @@ function respawnRing(r){
 
 // ---------- Toast / HUD ----------
 let toastT=null;
+const NO_EMOJI=/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B50}\u{2300}-\u{23FF}\u{FE0F}\u{200D}]/gu;
+const plainText=t=>String(t).replace(NO_EMOJI,'').replace(/\(\s*\)/g,'').replace(/\s+([,.!])/g,'$1').replace(/\s{2,}/g,' ').trim();
 function showToast(title,body,ms){
-  $('toastTitle').textContent=title; $('toastBody').textContent=body;
+  $('toastTitle').textContent=plainText(title); $('toastBody').textContent=plainText(body);
   $('toast').classList.add('show');
   clearTimeout(toastT); toastT=setTimeout(()=>$('toast').classList.remove('show'), ms||5000);
 }
 function hudMode(){
-  const nm={free:'✈️ Free Flight',collect:'⭐ Collect',combat:'⚔️ Combat'}[G.mode];
+  const nm={free:'Free flight',collect:'Collect',combat:'Combat'}[G.mode];
   $('modeChip').textContent=nm+' · '+DIFF[G.diff].label;
   $('scoreWrap').style.display=isHostile()?'flex':'none';
   $('photoBar').style.display=G.mode==='free'?'flex':'none';
@@ -4169,7 +4285,7 @@ function hudMode(){
 function hudScore(){
   const m=$('mult');
   if(G.mode==='combat'){
-    $('score').textContent='💥 '+G.kills;
+    $('score').textContent=G.kills+(G.kills===1?' kill':' kills');
     m.style.display=G.wave?'inline-block':'none'; m.textContent='Wave '+G.wave;
     return;
   }
@@ -4188,7 +4304,7 @@ function hudHP(){
   const f=$('hpFill');
   const r=G.hp/G.hpMax*100;
   f.style.width=r+'%';
-  f.style.background=r>60?'#7fd68a':(r>30?'#ffd166':'#ff6a5f');
+  f.style.background=r>35?'#ECE6DA':'#FF8B45';
 }
 // ---- critical damage, destruction, game over ----
 function setCritical(on,silent){
@@ -4307,7 +4423,7 @@ $('goMenu').addEventListener('click',()=>{ $('gameOver').style.display='none'; $
   let hr=null;
   try{ hr=new THREE.WebGLRenderer({canvas:cv, antialias:true, alpha:true, preserveDrawingBuffer:true}); }catch(e){ hr=null; }
   const hs=new THREE.Scene();
-  hs.add(new THREE.HemisphereLight(0xfff0e0,0x8f79b8,0.95));
+  hs.add(new THREE.HemisphereLight(0xf4efe6,0x34407a,1.0));
   const keyL=new THREE.DirectionalLight(0xffe2c0,0.85); keyL.position.set(-4,6,8); hs.add(keyL);
   const hc=new THREE.PerspectiveCamera(30,2.4,0.1,400);
   hc.position.set(0,9,40); hc.lookAt(0,0.5,0);
@@ -4846,8 +4962,8 @@ function updateRockets(dt){
 const ENEMIES=[];
 function makeEnemyPlane(big,esc){
   const g=new THREE.Group(); g.rotation.order='YXZ';
-  const bodyM=new THREE.MeshLambertMaterial({color:esc?0x3a6a78:(big?0x5a3a6e:0x8e4a5a), flatShading:true});
-  const wingM=new THREE.MeshLambertMaterial({color:esc?0x2a4a58:(big?0x44305a:0x6e3a48), flatShading:true});
+  const bodyM=new THREE.MeshLambertMaterial({color:esc?0x3a4a5c:(big?0x3d4659:0x8a3b30), flatShading:true});
+  const wingM=new THREE.MeshLambertMaterial({color:esc?0x26303d:(big?0x2c3344:0x5a2e2a), flatShading:true});
   const fus=new THREE.Mesh(new THREE.CylinderGeometry(1.6,2.2,11,7),bodyM);
   fus.rotation.x=Math.PI/2; g.add(fus);
   const wing=new THREE.Mesh(new THREE.BoxGeometry(20,0.6,4),wingM);
@@ -5122,7 +5238,7 @@ let radarT=0;
 function drawRadar(){
   const R=55, range=3200;
   rctx.clearRect(0,0,110,110);
-  rctx.strokeStyle='rgba(255,255,255,0.3)';
+  rctx.strokeStyle='rgba(236,230,218,0.3)';
   rctx.lineWidth=1;
   rctx.beginPath(); rctx.arc(R,R,52,0,7); rctx.stroke();
   rctx.beginPath(); rctx.arc(R,R,26,0,7); rctx.stroke();
@@ -5130,11 +5246,11 @@ function drawRadar(){
     let dx=(s.pos.x-F.pos.x)/range*52, dz=(s.pos.z-F.pos.z)/range*52;
     const dd=Math.hypot(dx,dz);
     if(dd>50){ dx*=50/dd; dz*=50/dd; }
-    rctx.fillStyle=s.kind==='genius'?'#ffd166':'#ffffff';
+    rctx.fillStyle=s.kind==='genius'?'#8DA6FF':'#ECE6DA';
     rctx.fillRect(R-dx-1.7, R-dz-1.7, 3.4,3.4);
   }
   if(isHostile()){
-    rctx.fillStyle='#ff5a4a';
+    rctx.fillStyle='#FF8B45';
     for(const e of ENEMIES){
       if(e.hp<=0) continue;
       const dx=(e.pos.x-F.pos.x)/range*52, dz=(e.pos.z-F.pos.z)/range*52;
@@ -5143,7 +5259,7 @@ function drawRadar(){
     }
   }
   rctx.save(); rctx.translate(R,R); rctx.rotate(-F.heading);
-  rctx.fillStyle='#7fe0ff';
+  rctx.fillStyle='#ECE6DA';
   rctx.beginPath(); rctx.moveTo(0,-7); rctx.lineTo(4.5,5); rctx.lineTo(-4.5,5); rctx.closePath(); rctx.fill();
   rctx.restore();
 }
@@ -5608,7 +5724,7 @@ function updateHUD(){
   const vs=F.vy*0.333;
   $('altChip').textContent=Math.round(F.pos.y)+' m'+(sim?' · '+(vs>=0?'↑':'↓')+Math.abs(vs).toFixed(1)+' m/s':'');
   const w=$('warnChip');
-  if(sim&&F.warn){ w.style.display='inline-flex'; w.textContent='⚠ '+F.warn; } else w.style.display='none';
+  if(sim&&F.warn){ w.style.display='inline-flex'; w.textContent=F.warn; } else w.style.display='none';
 }
 
 let last=performance.now(), frame=0;
